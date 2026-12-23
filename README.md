@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Syed Saifullah Shah — AI Engineer building agentic AI systems, LLM applications and AI workflow automation" src="./dark.svg" width="100%">
+  <img alt="Syed Saifullah Shah — AI Engineer and Agentic Full Stack Developer building LLM-powered web applications" src="./dark.svg" width="100%">
 </p>
 
 <p align="center">
@@ -7,116 +7,113 @@
   <a href="mailto:tirmezi.17@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="tel:+923025733496"><img src="https://img.shields.io/badge/Phone-0F172A?style=flat-square" alt="Phone +92 302 5733496"></a>
   <a href="https://github.com/saifullah-shah"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://saifullah-shah.netlify.app"><img src="https://img.shields.io/badge/Portfolio-10B981?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio"></a>
+  <img src="https://img.shields.io/badge/Experience-2.5%2B%20years-0EA5E9?style=flat-square" alt="2.5+ years experience">
 </p>
 
 ---
 
 ## Syed Saifullah Shah
 
-**AI Engineer** — BS (CS) Graduate, FAST National University of Computer & Emerging Sciences. I build agentic AI systems, LLM-powered applications and AI-driven automation that turn complex models into reliable, production-ready products.
+**AI Engineer | Agentic Full Stack Developer** — Lahore, Pakistan
 
-My work spans the AI application stack: agentic and multi-agent systems, LLM integration, retrieval-augmented generation (RAG) concepts, Model Context Protocol (MCP), prompt engineering and API-driven workflow automation — grounded in a foundation of AWS cloud and DevOps engineering.
+AI Engineer and full stack developer with 2.5+ years of professional experience building LLM-powered web applications end to end: RAG pipelines and LLM API integrations (Google Gemini, Groq) on Python/FastAPI back ends, delivered through type-safe React, Next.js and TypeScript interfaces.
+
+- Built an AI-driven student career-guidance platform piloted with **42 students**.
+- Built an explainable AI buying assistant backed by **165 automated tests** (123 Python unit tests + 42 end-to-end HTTP assertions).
+- Available immediately for onsite, hybrid, or remote roles in Lahore.
 
 ## Focus
 
 <table>
 <tr><td width="50%" valign="top">
 
-**Agentic AI & LLMs**
-- AI agents and multi-agent systems
-- LLM-powered assistants and chatbots
-- RAG concepts and prompt engineering
-- Model Context Protocol (MCP)
+**AI & LLMs**
+- Google Gemini API, Groq SDK
+- RAG pipelines and retrieval grounding
+- ChromaDB + Gemini Embeddings
+- Prompting, structured outputs, deterministic fallbacks
 
 </td><td width="50%" valign="top">
 
-**Generative AI Integration**
-- Google Gemini, Groq, Claude, ChatGPT
-- Grounding, guardrails and fallbacks
-- Evidence-based, explainable AI
-- AI workflow automation
+**Back-end & APIs**
+- Python, FastAPI
+- REST API design and request validation
+- Third-party API integration
+- Modular service design
 
 </td></tr>
 <tr><td valign="top">
 
-**AI Application Engineering**
-- Python, FastAPI, REST APIs
-- TypeScript, React, Next.js
-- Full-stack AI application delivery
-- MongoDB and relational databases
+**Front-end**
+- React, Next.js (App Router)
+- TypeScript, JavaScript (ES6+)
+- Tailwind CSS, responsive UI
+- Vite
 
 </td><td valign="top">
 
-**Cloud & DevOps**
-- AWS — EC2, S3, VPC, IAM, CloudWatch
-- Docker, Kubernetes, Terraform
-- CI/CD pipelines and observability
-- Linux and deployment
+**Data & Tooling**
+- MongoDB, MySQL, ChromaDB
+- Git, GitHub, Postman
+- Vitest, Python unit tests, end-to-end HTTP tests
+- Familiar with: Docker, AWS (EC2, S3, IAM), Linux, Make.com
 
 </td></tr>
 </table>
 
-## Highlights
+## Experience
 
-- **1.5+ years** of AI engineering experience (Mar 2025 – Sep 2026).
-- **165+ automated tests** written, including 123 Python unit tests and 42 end-to-end HTTP assertions.
-- **3 AI projects** shipped end to end.
-- **GenomeIQ** received formal appreciation from Khyber Pakhtunkhwa government officials, with consideration for regional implementation.
+**AI Engineer** — TechScape, Remote · *Mar 2025 – Sep 2026*
+- Developed the client-facing assessment and results flows of an AI-driven student career-guidance platform (200+ questions across subject knowledge, cognitive abilities, and career interests, Grades 9–12), integrated with a Python/FastAPI backend and the Google Gemini API.
+- Rendered structured API responses from a hybrid recommendation feature (assessment scoring, RAG retrieval, and LLM-generated explanations across Pakistani and Cambridge pathways) in the UI.
+- Built a RAG pipeline with ChromaDB and Gemini Embeddings over 80+ documents to ground responses.
+- Supported a pilot with 42 students, gathering user feedback and fixing bugs.
+
+**Junior Full Stack Developer** — TechScape, Remote · *Feb 2024 – Feb 2025*
+- Built responsive, component-based interfaces with React.js, Next.js, TypeScript, and Tailwind CSS, creating reusable UI components and consistent page layouts.
+- Integrated REST APIs into front-end applications, implementing data fetching, form validation, state management, and dynamic UI updates.
+- Improved responsiveness, usability, and cross-browser consistency while collaborating remotely with back-end developers to deliver features.
+
+**Lab Engineer** — Pak-Austria Fachhochschule Institute of Applied Sciences and Technology, Haripur · *Aug 2022 – Jan 2024*
+- Taught Programming Fundamentals and Object-Oriented Programming labs to undergraduates, guiding hands-on exercises and debugging.
+- Reviewed student code and supported lab assessments.
 
 ## Projects
 
-### The Buying Studio — *Explainable AI buying decision assistant*
-Built a full-stack laptop recommendation platform with deterministic eligibility and preference-based ranking, structured comparisons, and optional Gemini-powered explanations grounded in product evidence. Decision logic is separated from the AI layer, so the application keeps working when the LLM API is unavailable.
+### The Buying Studio — *Explainable AI Buying Decision Assistant* (2026)
+- Developed a responsive React and TypeScript front end with product comparison, saved selections, and real-time API communication.
+- Built the supporting modular FastAPI backend for requirement validation, budget constraints, shortlisting, and specification comparison.
+- Wrote 123 Python unit tests and 42 end-to-end HTTP assertions; separated decision logic from the Gemini layer with a deterministic fallback.
 
-`Python` · `FastAPI` · `React` · `TypeScript` · `Google Gemini`
+`React` `TypeScript` `Python` `FastAPI` `Google Gemini`
 
-### GenomeIQ — *Final Year Project*
-Engineered an end-to-end machine learning system that classifies raw genomic data to streamline gene identification. Full-stack delivery with a Python backend and SVM classifier, a React frontend, and MongoDB for application data. Presented the technical feasibility and social impact to KPK government officials, resulting in formal appreciation and consideration for regional implementation by KPITB.
+### Portfolio Platform — *Next.js Portfolio and Assistant* (2026)
+- Built a responsive portfolio with Next.js 16 App Router, React 19, TypeScript, and Tailwind CSS.
+- Implemented a server-side chat API route with the Groq SDK, input validation, and rate limiting, covered by Vitest tests.
 
-`Python` · `SVM` · `React` · `MongoDB` · `Machine Learning`
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Groq SDK` `Vitest`
 
-### AI LinkedIn Content Automation
-Built a Make.com workflow that researches topics in a chosen niche and generates five AI topic suggestions for human approval. The selected topic is passed to an LLM that writes a structured LinkedIn post with contextual hashtags, then publishes automatically via the LinkedIn API — a reusable, human-in-the-loop content pipeline.
+### GenomeIQ — *Genomic Data Analysis (Final Year Project)*
+- Built a React front end, Python backend, and MongoDB store around an SVM classifier for raw genomic data.
+- Presented to Khyber Pakhtunkhwa government officials and received formal appreciation.
 
-`Make.com` · `AI / LLM` · `LinkedIn API` · `Workflow Automation`
+`React` `Python` `SVM` `MongoDB`
 
-### Earlier DevOps Background — *Kubernetes, CI/CD & Observability*
-Migrated a legacy stack onto a GitOps-driven Kubernetes platform with Terraform and Argo CD, designed multi-stage Jenkins pipelines with automated rollbacks, and rolled out a Prometheus, Grafana, Loki and ELK observability stack with alerting runbooks.
+## Education
 
-`Kubernetes` · `Terraform` · `Argo CD` · `Jenkins` · `Prometheus` · `Grafana`
+**Bachelor of Science in Computer Science** — FAST-NUCES (2020)
 
-## Experience
+## Technical Skills
 
-**AI Engineer** — Algouistics Inc., Lahore · *Mar 2025 – Sep 2026*
-- Built and integrated AI applications with Python, Generative AI, LLMs and modern AI frameworks.
-- Designed agentic AI solutions — AI agents, intelligent workflows and task automation.
-- Developed LLM-powered chatbots and knowledge-based assistants with prompt engineering and API integrations.
-- Contributed to full-stack AI development with Python, TypeScript, React.js and Next.js, applying MCP and RAG concepts.
-
-**Lab Engineer** — Pak-Austria Fachhochschule, Haripur · *Sep 2023 – Jan 2025*
-- Taught Programming Fundamentals and Object-Oriented Programming (OOP) laboratory sessions.
-- Guided students through hands-on exercises, debugging and structured problem-solving.
-
-## Stack
-
-`Python` `TypeScript` `JavaScript` `FastAPI` `React` `Next.js` `REST APIs`
-`LLMs` `RAG` `MCP` `AI Agents` `Prompt Engineering` `Google Gemini` `Groq` `Claude`
-`AWS EC2` `AWS S3` `VPC` `IAM` `Docker` `Kubernetes` `Terraform`
-`MongoDB` `MySQL` `DynamoDB` `Amazon RDS`
-`Git` `GitHub` `GitLab` `Make.com` `VS Code` `Postman`
-
-## Beyond the Terminal
-
-- Represented FAST-NUCES in national speed programming competitions, including **SOFTEC** and **NASCON**.
-- Project concept appreciated by **KPITB** for regional implementation.
-- More work and case studies at **[saifullah-shah.netlify.app](https://saifullah-shah.netlify.app)**.
+`Python` `FastAPI` `Google Gemini API` `Groq SDK` `RAG` `ChromaDB` `Claude Code` `Codex`
+`React` `Next.js (App Router)` `TypeScript` `JavaScript (ES6+)` `Tailwind CSS` `HTML5` `CSS3` `Vite`
+`MongoDB` `MySQL` `Git` `GitHub` `Postman` `Vitest` `Python unit tests` `End-to-end HTTP tests`
+`Docker` `AWS (EC2, S3, IAM)` `Linux` `Make.com`
 
 ## Connect
 
 | | |
 |---|---|
-| **Portfolio** | [saifullah-shah.netlify.app](https://saifullah-shah.netlify.app) |
 | **GitHub** | [github.com/saifullah-shah](https://github.com/saifullah-shah) |
 | **LinkedIn** | [in/syed-saifullah-shah-9702a6154](https://www.linkedin.com/in/syed-saifullah-shah-9702a6154/) |
 | **Email** | [tirmezi.17@gmail.com](mailto:tirmezi.17@gmail.com) |
